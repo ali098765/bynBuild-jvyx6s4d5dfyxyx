@@ -1,0 +1,32 @@
+const arabicDialectNames = <String, String>{
+  'iraqi': 'العراقية',
+  'msa': 'الفصحى',
+  'egyptian': 'المصرية',
+  'levantine': 'الشامية',
+  'syrian': 'السورية',
+  'lebanese': 'اللبنانية',
+  'palestinian': 'الفلسطينية',
+  'jordanian': 'الأردنية',
+  'gulf': 'الخليجية',
+  'saudi': 'السعودية',
+  'najdi': 'النجدية',
+  'hijazi': 'الحجازية',
+  'kuwaiti': 'الكويتية',
+  'emirati': 'الإماراتية',
+  'qatari': 'القطرية',
+  'bahraini': 'البحرينية',
+  'omani': 'العُمانية',
+  'yemeni': 'اليمنية',
+  'maghrebi': 'المغاربية',
+  'moroccan': 'المغربية',
+  'algerian': 'الجزائرية',
+  'tunisian': 'التونسية',
+  'libyan': 'الليبية',
+  'hassaniya': 'الحسانية',
+  'mauritanian': 'الحسانية الموريتانية',
+  'chadian': 'التشادية',
+  'sudanese': 'السودانية',
+};
+
+const dubbingModes = <String>{'HYBRID', 'AUDIO_ONLY', 'SUBTITLE_ONLY'};
+const qualityModes = <String>{'AUTO', 'FAST', 'ACCURATE'};

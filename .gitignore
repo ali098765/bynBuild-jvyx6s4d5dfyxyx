@@ -1,0 +1,27 @@
+# Android / Gradle
+.gradle/
+android/.gradle/
+android/local.properties
+.externalNativeBuild/
+.cxx/
+*.iml
+*.jks
+*.keystore
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+
+# IDE and OS
+.idea/
+.DS_Store
+
+# Generated artifacts
+*.apk
+*.aab
+.artifacts/
+docs/old/
